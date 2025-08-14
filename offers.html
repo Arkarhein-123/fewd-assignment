@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover amazing deals and special offers on premium coffee and brewing equipment at Bean Boutique.">
+    <title>Special Offers - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="./index.html"><img src="./images/Coffee_logo.png" alt="Coffee_logo"></a>
+                <h1>Bean Boutique</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Our Coffee</a></li>
+                    <li><a href="equipment.html">Brewing Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html" class="active">Special Offers</a></li>
+                    <li><a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span
+                                id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="offers-hero">
+        <div class="container">
+            <div>
+                <h2>Special Offers & Deals</h2>
+                <p>Discover amazing discounts on our premium coffee selection and brewing equipment. Limited time offers
+                    for coffee lovers!</p>
+                <a href="#current-offers" class="btn">View Current Offers</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="current-offers" class="offers-container">
+        <div class="container">
+            <div class="section-title">
+                <h2>Current Offers</h2>
+                <p>Don't miss out on these limited-time deals. Stock up on your favorites and save big!</p>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card" data-item-name="Cappuccino Special" data-item-price="15.99"
+                    data-item-image="images/Cappuccino.jpg"
+                    data-item-desc="Experience the floral and citrus notes of our premium Cappuccino. Limited stock available at this price!">
+                    <span class="offer-badge">Limited Time</span>
+                    <div class="offer-image">
+                        <img src="images/Cappuccino.jpg" alt="Cappuccino Special">
+                    </div>
+                    <div class="offer-content">
+                        <h3>Cappuccino Special</h3>
+                        <div class="offer-price">
+                            <span class="current-price">$15.99</span>
+                            <span class="original-price">$18.99</span>
+                            <span class="discount">16% OFF</span>
+                        </div>
+                        <p class="offer-details">Experience the floral and citrus notes of our premium Cappuccino.
+                            Limited stock available at this price!</p>
+                        <button class="btn btn-small add-to-cart-btn">ADD TO CART</button>
+                        <div class="offer-meta">
+                            <div class="offer-expires" data-end-date="2025-07-11T23:59:59"> <i class="far fa-clock"></i>
+                                <span class="countdown-timer"></span>
+                            </div>
+                            <div class="offer-stock">
+                                <i class="fas fa-box"></i> 12 left in stock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card" data-item-name="Rancilio Silvia" data-item-price="611.99"
+                    data-item-image="images/rancilio-silvia.jpg"
+                    data-item-desc="Unleash café-quality espresso at home. Offer valid while supplies last!">
+                    <span class="offer-badge">Discount</span>
+                    <div class="offer-image">
+                        <img src="images/rancilio-silvia.jpg" alt="rancilio-silvia">
+                    </div>
+                    <div class="offer-content">
+                        <h3>Rancilio Silvia</h3>
+                        <div class="offer-price">
+                            <span class="current-price">$611.99</span>
+                            <span class="original-price">$849.99</span>
+                            <span class="discount">28% OFF</span>
+                        </div>
+                        <p class="offer-details">Unleash café-quality espresso at home. Offer valid while supplies last!
+                        </p>
+                        <button class="btn btn-small add-to-cart-btn">ADD TO CART</button>
+                        <div class="offer-meta">
+                            <div class="offer-expires">
+                                <i class="far fa-clock"></i> Limited time offer
+                            </div>
+                            <div class="offer-stock">
+                                <i class="fas fa-fire"></i> Hot deal
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <span class="offer-badge">Subscription</span>
+                    <div class="offer-image">
+                        <img src="images/coffee-subscription.jpeg" alt="Coffee Subscription">
+                    </div>
+                    <div class="offer-content">
+                        <h3>Subscribe & Save 15%</h3>
+                        <div class="offer-price">
+                            <span class="current-price">From $15.99/month</span>
+                        </div>
+                        <p class="offer-details">Never run out of your favorite coffee. Subscribe now and save 15% on
+                            every order with free shipping.</p>
+                        <a href="#subscription" class="btn btn-small">Subscribe Now</a>
+                        <div class="offer-meta">
+                            <div class="offer-expires">
+                                <i class="fas fa-sync-alt"></i> Flexible delivery
+                            </div>
+                            <div class="offer-stock">
+                                <i class="fas fa-truck"></i> Free shipping
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscription-plans-container">
+        <div class="container">
+            <div class="subscription-title">
+                <h2>Subscription Plans</h2>
+                <p>Enjoy our  subscription plans with access to exclusive offers and discounts.</p>
+
+            </div>
+            <div class="subscription-grid">
+                <div class="subscription-card card-1">
+                    <h2>☕Basic☕</h2>
+                    <ul>
+                        <li>✅ Fresh coffee beans monthly</li>
+                        <li>❌ Free first bag</li>
+                        <li>❌ Exclusive blends</li>
+                        <li>❌ Coffee tips & recipes</li>
+                        <li>❌ Free branded mug</li>
+                        <li>❌ Access to virtual tasting</li>
+                        <li>✅ Skip/Pause anytime</li>
+                        <li>❌ Referral rewards</li>
+                    </ul>
+                    <div class="price">10$/monthly</div>
+                    <button class="btn btn-small">SUBSCRIBE NOW</button>
+                </div>
+                <div class="subscription-card card-2">
+                    <h2>☕Premium☕</h2>
+                    <ul>
+                        <li>✅ Fresh coffee beans monthly</li>
+                        <li>✅ Free first bag</li>
+                        <li>❌ Exclusive blends</li>
+                        <li>✅ Coffee tips & recipes</li>
+                        <li>❌ Free branded mug</li>
+                        <li>❌ Access to virtual tasting</li>
+                        <li>✅ Skip/Pause anytime</li>
+                        <li>✅ Referral rewards</li>
+                    </ul>
+                    <div class="price">20$/monthly</div>
+                    <button class="btn btn-small">SUBSCRIBE NOW</button>
+                </div>
+                <div class="subscription-card card-3">
+                    <h2>☕Elite☕</h2>
+                    <ul>
+                        <li>✅ Fresh coffee beans monthly</li>
+                        <li>✅ Free first bag</li>
+                        <li>✅ Exclusive blends</li>
+                        <li>✅ Coffee tips & recipes</li>
+                        <li>✅ Free branded mug</li>
+                        <li>✅ Access to virtual tasting</li>
+                        <li>✅ Skip/Pause anytime</li>
+                        <li>✅ Referral rewards</li>
+                    </ul>
+                    <div class="price">25$/monthly</div>
+                    <button class="btn btn-small">SUBSCRIBE NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="subscription" class="subscription-section">
+        <div class="container">
+            <div class="subscription-box">
+                <h2>Join Our Coffee Club</h2>
+                <p>Subscribe to our newsletter and be the first to know about exclusive offers, new arrivals, and
+                    special discounts. Plus, get 15% off your first order!</p>
+
+                <form class="subscription-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+
+                <div class="benefits">
+                    <div class="benefit">
+                        <i class="fas fa-tag"></i>
+                        <div class="benefit-text">
+                            <h4>Exclusive Deals</h4>
+                            <p>Get access to subscriber-only discounts and early access to sales.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit">
+                        <i class="fas fa-coffee"></i>
+                        <div class="benefit-text">
+                            <h4>Fresh Updates</h4>
+                            <p>Be the first to know about new coffee arrivals and seasonal blends.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit">
+                        <i class="fas fa-gift"></i>
+                        <div class="benefit-text">
+                            <h4>Birthday Treat</h4>
+                            <p>Receive a special gift on your birthday from us!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bean Boutique</h4>
+                    <p>123 Coffee Lane<br>Brewville, CA 90210<br>Phone: (555) 123-4567<br>Email: info@beanboutique.com
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday: 7am - 7pm<br>
+                        Saturday: 8am - 8pm<br>
+                        Sunday: 8am - 6pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="coffee.html">Our Coffee</a></li>
+                        <li><a href="equipment.html">Brewing Equipment</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bean Boutique. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/offers.js"></script>
+</body>
+
+</html>

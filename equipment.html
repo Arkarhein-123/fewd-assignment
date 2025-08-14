@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium coffee brewing equipment at Bean Boutique. Everything you need to brew the perfect cup at home.">
+    <title>Brewing Equipment - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="./index.html"><img src="./images/Coffee_logo.png" alt="Coffee_logo"></a>
+                <h1>Bean Boutique</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Our Coffee</a></li>
+                    <li><a href="equipment.html" class="active">Brewing Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="equipment-hero">
+        <div class="container">
+            <div>
+                <h2>Brewing Equipment</h2>
+                <p>Everything you need to brew the perfect cup of coffee at home, from beginner setups to professional-grade equipment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="equipment-intro">
+            <h2>Shop by Category</h2>
+            <p>Whether you're new to specialty coffee or a seasoned barista, we have the right tools to elevate your brewing experience.</p>
+        </div>
+        
+        <div class="equipment-categories">
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/coffee-makers-icon.jpg" alt="Coffee Makers">
+                </div>
+                <div class="category-details">
+                    <h3>Coffee Makers</h3>
+                    <p>Automatic and manual brewers</p>
+                    <a href="#coffee-makers" class="btn btn-small">Shop Now</a>
+                </div>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/espresso-machines-icon.jpg" alt="Espresso Machines">
+                </div>
+                <div class="category-details">
+                    <h3>Espresso Machines</h3>
+                    <p>For the perfect shot</p>
+                    <a href="#espresso-machines" class="btn btn-small">Shop Now</a>
+                </div>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/grinders-icon.jpg" alt="Coffee Grinders">
+                </div>
+                <div class="category-details">
+                    <h3>Grinders</h3>
+                    <p>Freshly ground perfection</p>
+                    <a href="#grinders" class="btn btn-small">Shop Now</a>
+                </div>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/accessories-icon.jpeg" alt="Accessories">
+                </div>
+                <div class="category-details">
+                    <h3>Accessories</h3>
+                    <p>Tools for the perfect brew</p>
+                    <a href="#accessories" class="btn btn-small">Shop Now</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="search-bar equipment-filters">
+            <input type="text" id="equipment-search" placeholder="Search equipment...">
+            <i class="fas fa-search search-icon"></i>
+        </div>
+        
+        <h2 class="section-title" id="coffee-makers">Coffee Makers</h2>
+        <div class="equipment-grid">
+            <div class="equipment-item"
+                 data-item-name="Chemex Classic Series"
+                 data-item-price="29.99"
+                 data-item-image="images/chemex-classic.png"
+                 data-item-desc="The iconic pour-over coffee maker that combines elegant design with exceptional brewing performance.">
+                <div class="equipment-img">
+                    <img src="images/chemex-classic.png" alt="Chemex Classic">
+                    <span class="sale-badge">Sale</span>
+                </div>
+                <div class="equipment-details">
+                    <h3>Chemex Classic Series</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">
+                            <span class="original-price">$49.99</span>
+                            $29.99
+                        </div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(128)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">The iconic pour-over coffee maker that combines elegant design with exceptional brewing performance.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="equipment-item"
+                 data-item-name="AeroPress Go"
+                 data-item-price="34.99"
+                 data-item-image="images/aeropress-go.jpg"
+                 data-item-desc="The portable coffee maker that makes rich, smooth coffee in under a minute, anywhere.">
+                <div class="equipment-img">
+                    <img src="images/aeropress-go.jpg" alt="AeroPress Go">
+                </div>
+                <div class="equipment-details">
+                    <h3>AeroPress Go</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">$34.99</div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(86)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">The portable coffee maker that makes rich, smooth coffee in under a minute, anywhere.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="equipment-item"
+                 data-item-name="Technivorm Moccamaster"
+                 data-item-price="329.99"
+                 data-item-image="images/technivorm-moccamaster.png"
+                 data-item-desc="The gold standard for automatic pour-over coffee makers, handcrafted in the Netherlands.">
+                <div class="equipment-img">
+                    <img src="images/technivorm-moccamaster.png" alt="Technivorm Moccamaster">
+                </div>
+                <div class="equipment-details">
+                    <h3>Technivorm Moccamaster</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">$329.99</div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(64)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">The gold standard for automatic pour-over coffee makers, handcrafted in the Netherlands.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h2 class="section-title" id="espresso-machines">Espresso Machines</h2>
+        <div class="equipment-grid">
+            <div class="equipment-item"
+                 data-item-name="Breville Bambino Plus"
+                 data-item-price="499.99"
+                 data-item-image="images/breville-bambino.png"
+                 data-item-desc="Compact yet powerful, the perfect entry into home espresso with automatic milk texturing.">
+                <div class="equipment-img">
+                    <img src="images/breville-bambino.png" alt="Breville Bambino Plus">
+                    <span class="sale-badge">Best Seller</span>
+                </div>
+                <div class="equipment-details">
+                    <h3>Breville Bambino Plus</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">$499.99</div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(214)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">Compact yet powerful, the perfect entry into home espresso with automatic milk texturing.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="equipment-item"
+                 data-item-name="Rancilio Silvia"
+                 data-item-price="849.99"
+                 data-item-image="images/rancilio-silvia.png"
+                 data-item-desc="A commercial-grade single boiler espresso machine for the serious home barista.">
+                <div class="equipment-img">
+                    <img src="images/rancilio-silvia.png" alt="Rancilio Silvia">
+                </div>
+                <div class="equipment-details">
+                    <h3>Rancilio Silvia</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">$849.99</div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(147)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">A commercial-grade single boiler espresso machine for the serious home barista.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="equipment-item"
+                 data-item-name="Flair Pro 2"
+                 data-item-price="325.00"
+                 data-item-image="images/flair-pro-2.png"
+                 data-item-desc="A manual lever espresso maker that gives you complete control over every aspect of extraction.">
+                <div class="equipment-img">
+                    <img src="images/flair-pro-2.png" alt="Flair Pro 2">
+                </div>
+                <div class="equipment-details">
+                    <h3>Flair Pro 2</h3>
+                    <div class="equipment-meta">
+                        <div class="equipment-price">$325.00</div>
+                        <div class="equipment-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(92)</span>
+                        </div>
+                    </div>
+                    <p class="equipment-desc">A manual lever espresso maker that gives you complete control over every aspect of extraction.</p>
+                    <div class="equipment-actions">
+                        <button class="wishlist-btn" title="Add to wishlist">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn btn-small add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="equipment-cta">
+            <h3>Need help choosing the right equipment?</h3>
+            <p>Our coffee experts are here to help you find the perfect brewing setup for your needs and budget.</p>
+            <a href="#" class="btn btn-outline">Contact Us</a>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h3>Stay Updated</h3>
+            <p>Subscribe to our newsletter for the latest products, brewing tips, and exclusive offers.</p>
+            <form id="newsletter-form" class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bean Boutique</h4>
+                    <p>123 Coffee Lane<br>Brewville, CA 90210<br>Phone: (555) 123-4567<br>Email: info@beanboutique.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday: 7am - 7pm<br>
+                    Saturday: 8am - 8pm<br>
+                    Sunday: 8am - 6pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="coffee.html">Our Coffee</a></li>
+                        <li><a href="equipment.html">Brewing Equipment</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bean Boutique. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/equipment.js"></script>
+</body>
+</html>
